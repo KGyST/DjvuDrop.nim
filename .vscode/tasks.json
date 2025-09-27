@@ -1,0 +1,22 @@
+// tasks.json
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "nim compile",
+        "type": "shell",
+        "command": "nim",
+        "args": [
+          "c",
+          "-r",
+          "--out:bin/${fileBasenameNoExtension}.exe",
+          "${file}"
+        ],
+        "group": "build",
+        "problemMatcher": [
+          "$gcc"
+        ]
+      }
+    ]
+  }
+  
